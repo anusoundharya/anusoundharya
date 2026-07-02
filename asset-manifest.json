@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/anusoundharya/static/css/main.f855e6bc.css",
+    "main.js": "/anusoundharya/static/js/main.ef667e61.js",
+    "static/js/453.a1941033.chunk.js": "/anusoundharya/static/js/453.a1941033.chunk.js",
+    "static/media/logo.svg": "/anusoundharya/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "index.html": "/anusoundharya/index.html",
+    "main.f855e6bc.css.map": "/anusoundharya/static/css/main.f855e6bc.css.map",
+    "main.ef667e61.js.map": "/anusoundharya/static/js/main.ef667e61.js.map",
+    "453.a1941033.chunk.js.map": "/anusoundharya/static/js/453.a1941033.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f855e6bc.css",
+    "static/js/main.ef667e61.js"
+  ]
+}
